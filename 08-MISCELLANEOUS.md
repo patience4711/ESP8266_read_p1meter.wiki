@@ -13,7 +13,11 @@ Now we can put it open to the world with more peace of mind. But use a strong pa
 The software on the ESP32C3 can be renewed 'over the air' (OTA). This works as follows: Be sure you downloaded the firmwarefile on a known location on your pc/laptop. Click <span class='kleur'>'settings'</span> and <span class='kleur'>'software update'</span>. At this page you can point to the firmware file and click 'update'.<br>
 
 ## request data via http:
-**http://ip_of_esp_ecu/API/telegram** returnes the last valid complete telegram that was received.
+**http://ip_of_esp_ecu/API/v1/data** returns data that is compatible with the home wizzard p1 dongle This will look like:
+{"smr_version":50,"meter_model":"XS210","wifi_ssid":"hansiart","wifi_strength":108,"total_power_import_t1_kwh":1477.206,"total_power_import_t2_kwh":1992.399,"total_power_export_t1_kwh":610.769,"total_power_export_t2_kwh":357.748,"active_power_w":0,"active_power_l1_w":83}
+
+**http://ip_of_esp_ecu/API/telegram** returnes the last valid complete telegram that was received.<br>
+
 When you issue a link like **http://ip_of_esp_ecu/get.Data**, you'l get the signifficant data in a json with the format: {"ECON_HT":0,"ECON_LT":51.775,"ERET_HT":0,"ERET_LT":24.413,"PACTUAL_CON":335,"PACTUAL_RET":0,"enR":24.413,"enC":51.775,"aPo":335,"gAs":16.713,"rm":0}<br>
 The numeric values are float.<br> 
  - ECON_HT     = Energy consumed High tariff<br> 
