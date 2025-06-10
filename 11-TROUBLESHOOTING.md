@@ -4,7 +4,7 @@ If you flashed a used ESP, sometimes the esp module does not want to connect to 
 
 Another trick: Watch the serial monitor while connecting and if you see "Youpy, connected!" push the resetbutton. The Esp wil now reboot and connect, showing its IP.
 
-If not, as a workaround, you can first flash another program, (with Flash Size configuration 4MB(FS:2MB OTA:~1019KB)) for example a basic web server, with the wifi credentials hardcoded. If this connects, you can flash the ESP-ECU. This will then connect with the already existing credentials. The admin password now is probably 0000. You can change this by starting the AP via the menu.
+If not, as a workaround, you can first flash another program, (with Flash Size configuration 4MB(FS:2MB OTA:~1019KB)) for example a basic web server, with the wifi credentials hardcoded. If this connects, you can flash the ESP-p1meter. This will then connect with the already existing credentials. The admin password now is probably 0000. You can change this by starting the AP via the menu.
 <br><br>
 
 ![flashing](https://user-images.githubusercontent.com/12282915/231171452-e34cfefd-93d9-40df-b171-68b3ca78d9d7.jpg)
