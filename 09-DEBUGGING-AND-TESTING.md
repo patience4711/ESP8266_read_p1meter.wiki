@@ -7,7 +7,7 @@ When we open the console, the output of a poll shows up in the screen. Some comm
 <br>Click 'help' to all commands.
 
 ## SERIAL DEBUGGING
-In addition there is info on the serial port that can be watched with the serial communicator or arduino serial monitor. If you type LIST-COMMANDS in the serial monitor, you get a list of things you can do.
+At boot, a lot of system information is printed to a serial monitor, you can see a.o. the contents of the filles in spiffs, the ip, and 
 
 ## 10;DIAG
 If this value = true it means that all debuginfo is shown in the console. You can follow the bootup process from the moment the wifi is set. If you issue **10;diag** the value is toggled. The answer = 'set diagNose to 0/1'. You should set this to 0 when you leave the console. In the menu "settings you can also set this bool.
